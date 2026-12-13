@@ -1,13 +1,3 @@
----
-description: Modèle et checklist pour ajouter une recette dans le carnet Cookezy.
-globs:
-  - "lib/recipes.ts"
-  - "lib/recipe-schema.ts"
-  - "lib/types.ts"
-  - "content/recipes/*.json"
-  - "app/api/recettes/**"
----
-
 # Données recettes (modèle Cookezy)
 
 Le schéma TypeScript est la source de vérité : types `Recipe` et `Ingredient` dans [`lib/types.ts`](lib/types.ts). Le catalogue vivant est la table Neon `recipes` (`data` jsonb). [`lib/recipes.ts`](lib/recipes.ts) lit cette table à chaque requête. Les fichiers [`content/recipes/`](content/recipes/) ne servent qu’au chargement initial (`npm run db:seed`).

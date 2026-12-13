@@ -1,11 +1,3 @@
----
-description: Design system Cookezy — palette, typographie, tokens. Appliquer sur toute création ou modification de composant ou de page.
-globs:
-  - "**/*.tsx"
-  - "**/*.css"
-alwaysApply: true
----
-
 # Design System Cookezy
 
 ## Principes
