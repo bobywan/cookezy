@@ -10,15 +10,15 @@ Carnet de recettes. Les recettes publiées sont dans Neon. Une personne prépare
 
 ## Stack
 
-| Outil | Usage |
-| --- | --- |
-| Next.js 16 | App Router |
-| TypeScript | Typage strict |
-| Tailwind CSS 4 | Styles, tokens dans le design system |
-| Biome | Lint et format |
-| Neon | Postgres du catalogue et des demandes |
-| Resend | E-mail à l’arrivée d’une demande |
-| Node.js 24 | Runtime |
+| Outil          | Usage                                 |
+| -------------- | ------------------------------------- |
+| Next.js 16     | App Router                            |
+| TypeScript     | Typage strict                         |
+| Tailwind CSS 4 | Styles, tokens dans le design system  |
+| Biome          | Lint et format                        |
+| Neon           | Postgres du catalogue et des demandes |
+| Resend         | E-mail à l’arrivée d’une demande      |
+| Node.js 24     | Runtime                               |
 
 ## Démarrage
 
@@ -66,13 +66,13 @@ Une variable ajoutée est prise en compte au déploiement suivant. Ensuite, `htt
 
 ## Scripts
 
-| Commande | Description |
-| --- | --- |
-| `npm run dev` | Serveur de développement |
-| `npm run build` | Build de production |
-| `npm run start` | Sert le build |
-| `npm run check` | Lint, format et imports (Biome) |
-| `npm run ci` | Vérification en lecture seule |
+| Commande          | Description                         |
+| ----------------- | ----------------------------------- |
+| `npm run dev`     | Serveur de développement            |
+| `npm run build`   | Build de production                 |
+| `npm run start`   | Sert le build                       |
+| `npm run check`   | Lint, format et imports (Biome)     |
+| `npm run ci`      | Vérification en lecture seule       |
 | `npm run db:seed` | Charge `content/recipes/` dans Neon |
 
 ## Repères

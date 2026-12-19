@@ -25,8 +25,7 @@ export async function getRecipeBySlug(slug: string): Promise<Recipe | undefined>
 }
 
 export type InsertResult =
-  | { status: "created" }
-  | { status: "conflict"; fields: Array<"id" | "slug"> };
+  { status: "created" } | { status: "conflict"; fields: Array<"id" | "slug"> };
 
 function isUniqueViolation(error: unknown): boolean {
   return typeof error === "object" && error !== null && "code" in error && error.code === "23505";
