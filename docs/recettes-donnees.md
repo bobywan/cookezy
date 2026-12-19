@@ -44,10 +44,7 @@ JSON valide (guillemets doubles, pas de virgule finale).
     { "quantity": 200, "unit": "g", "name": "ingrédient exemple" },
     { "quantity": 2, "unit": "", "name": "éléments sans unité" }
   ],
-  "steps": [
-    "Première étape, claire et actionnable.",
-    "Deuxième étape."
-  ],
+  "steps": ["Première étape, claire et actionnable.", "Deuxième étape."],
   "tags": ["tag-un", "tag-deux"]
 }
 ```

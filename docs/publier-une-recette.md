@@ -61,7 +61,11 @@ Le corps est le même JSON. `slug` et `id` restent optionnels : sans `slug`, il 
 Succès `201` :
 
 ```json
-{ "ok": true, "slug": "tarte-aux-pommes", "url": "https://cookezy.vercel.app/recettes/tarte-aux-pommes" }
+{
+  "ok": true,
+  "slug": "tarte-aux-pommes",
+  "url": "https://cookezy.vercel.app/recettes/tarte-aux-pommes"
+}
 ```
 
 À corriger `400`, ou déjà publiée `409` :
