@@ -27,6 +27,9 @@ jobs:
       - name: Lint & format check (Biome)
         run: npm run ci
 
+      - name: Test release
+        run: npm run test:release
+
       - name: Type-check & Build
         run: npm run build
 
